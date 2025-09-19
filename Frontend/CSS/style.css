@@ -1,0 +1,15 @@
+body{
+    background-color: black;
+    background-image:url(../ASSETS/ImageFondoBD.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+};
+
+form{
+    max-width: 400px;
+    width: 100%;
+};
